@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "versionCode": 112,
-  "versionName": "0.26.28",
-  "minVersionCode": 112,
+  "versionCode": 113,
+  "versionName": "0.26.29",
+  "minVersionCode": 113,
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.28/YattaTv.apk",
-    "size": 16808610,
-    "sha256": "c5406222bc1b72f9fa8acbc212b06f072afcb17bb398a4297845da54071eef5f",
-    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/864525490"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.29/YattaTv.apk",
+    "size": 16816416,
+    "sha256": "2f5bdff55e223e3ab008501e5061dccec07581dd681dc353f524a223ff7e7552",
+    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/866729187"
   },
-  "notes": "La catégorie France apparaît sous Favoris dans le Direct, avec 89 chaînes classées et une seule entrée par chaîne. En mode aperçu, la vidéo et la liste gardent leur place pendant le défilement. Activation requise sur les boîtiers non enregistrés."
+  "notes": "Détection automatique du nouveau serveur MadPlay77 depuis la fiche du match, au sein du domaine vidéo actuel. Mise à jour Android TV obligatoire. Activation requise sur les boîtiers non enregistrés."
 }
