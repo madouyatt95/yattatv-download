@@ -4,7 +4,7 @@
   "versionName": "0.26.32",
   "minVersionCode": 113,
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/untagged-ba1cc21f16ecc3a229a0/YattaTv.apk",
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.32/YattaTv.apk",
     "size": 17628240,
     "sha256": "76312873697b800bad6ec615e6781892aafe842bbbde42eebfa5a5bc8a1cc4d7",
     "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/867687678"
