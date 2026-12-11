@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "versionCode": 110,
-  "versionName": "0.26.26",
+  "versionCode": 112,
+  "versionName": "0.26.28",
+  "minVersionCode": 112,
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.26/YattaTv.apk",
-    "size": 17591057,
-    "sha256": "180571184e5598d2b85d5c9327edd1b5390374a0f12ce24f716fd0d4704ccaab",
-    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/863424305"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.28/YattaTv.apk",
+    "size": 16808610,
+    "sha256": "c5406222bc1b72f9fa8acbc212b06f072afcb17bb398a4297845da54071eef5f",
+    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/864525490"
   },
-  "minVersionCode": 110,
-  "notes": "Activation requise au premier lancement sur les boîtiers non enregistrés. Direct, Films, Séries et Animés ouvrent les catégories. Navigation de Matchs simplifiée, adresses MadPlay77 actualisées à distance et synopsis complets."
+  "notes": "La catégorie France apparaît sous Favoris dans le Direct, avec 89 chaînes classées et une seule entrée par chaîne. En mode aperçu, la vidéo et la liste gardent leur place pendant le défilement. Activation requise sur les boîtiers non enregistrés."
 }
