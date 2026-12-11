@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "versionCode": 113,
-  "versionName": "0.26.29",
+  "versionCode": 116,
+  "versionName": "0.26.32",
   "minVersionCode": 113,
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.29/YattaTv.apk",
-    "size": 16816416,
-    "sha256": "2f5bdff55e223e3ab008501e5061dccec07581dd681dc353f524a223ff7e7552",
-    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/866729187"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/untagged-ba1cc21f16ecc3a229a0/YattaTv.apk",
+    "size": 17628240,
+    "sha256": "76312873697b800bad6ec615e6781892aafe842bbbde42eebfa5a5bc8a1cc4d7",
+    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/867687678"
   },
-  "notes": "Détection automatique du nouveau serveur MadPlay77 depuis la fiche du match, au sein du domaine vidéo actuel. Mise à jour Android TV obligatoire. Activation requise sur les boîtiers non enregistrés."
+  "notes": "95 nouvelles chaînes Sport Sonix, filtres par pays et 19 variantes de secours. Flux Sonix France et chargement des affiches MadPlay77."
 }
