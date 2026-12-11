@@ -1,12 +1,13 @@
 {
   "schema": 1,
-  "versionName": "0.26.9",
-  "versionCode": 93,
+  "versionCode": 110,
+  "versionName": "0.26.26",
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.9/YattaTv.apk",
-    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/798197831",
-    "sha256": "9d707b77e2976ba4af8fb6033124f9f07c3989d76229dc113503e2572fa9136a",
-    "size": 16488964
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.26/YattaTv.apk",
+    "size": 17591057,
+    "sha256": "180571184e5598d2b85d5c9327edd1b5390374a0f12ce24f716fd0d4704ccaab",
+    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/863424305"
   },
-  "notes": "Double écran : OK sélectionne Chaînes et les flèches parcourent les commandes. Le retour au simple écran rétablit le son. Matchs : résultats par date sur 7 jours et historique jusqu’à 30 jours."
+  "minVersionCode": 110,
+  "notes": "Activation requise au premier lancement sur les boîtiers non enregistrés. Direct, Films, Séries et Animés ouvrent les catégories. Navigation de Matchs simplifiée, adresses MadPlay77 actualisées à distance et synopsis complets."
 }
