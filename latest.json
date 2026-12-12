@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "versionCode": 116,
-  "versionName": "0.26.32",
+  "versionCode": 120,
+  "versionName": "0.26.36",
   "minVersionCode": 113,
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.32/YattaTv.apk",
-    "size": 17628240,
-    "sha256": "76312873697b800bad6ec615e6781892aafe842bbbde42eebfa5a5bc8a1cc4d7",
-    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/867687678"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.36/YattaTv.apk",
+    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/868279524",
+    "size": 17750904,
+    "sha256": "0dd823bc0ac9e4313d092adb8fe5c0a0f13494b4fa3c4a61e16113e7e449b2b2"
   },
-  "notes": "95 nouvelles chaînes Sport Sonix, filtres par pays et 19 variantes de secours. Flux Sonix France et chargement des affiches MadPlay77."
+  "notes": "Recherche universelle, meilleur résultat illustré, rangées horizontales et retour à la même affiche. Nouveautés Films et Séries, catalogue FS3 et choix VF et VOSTFR selon disponibilité."
 }
