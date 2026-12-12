@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "versionCode": 16,
+  "versionName": "0.1.15",
+  "apk": {
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/mobile-v0.1.15/YattaTv-Mobile.apk",
+    "size": 18411024,
+    "sha256": "3c23f05d5311311455adfcc587d446f04085e55de752d9c9d2cb5b64695131ce"
+  }
+}
