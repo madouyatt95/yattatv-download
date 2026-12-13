@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "versionCode": 120,
-  "versionName": "0.26.36",
+  "versionCode": 121,
+  "versionName": "0.26.37",
   "minVersionCode": 113,
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.36/YattaTv.apk",
-    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/868279524",
-    "size": 17750904,
-    "sha256": "0dd823bc0ac9e4313d092adb8fe5c0a0f13494b4fa3c4a61e16113e7e449b2b2"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.37/YattaTv.apk",
+    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/874216044",
+    "size": 15632183,
+    "sha256": "9ef166d228cdc0d5bbd222265c2f2673c225e9edcc919010d676b96ab8a21850"
   },
-  "notes": "Recherche universelle, meilleur résultat illustré, rangées horizontales et retour à la même affiche. Nouveautés Films et Séries, catalogue FS3 et choix VF et VOSTFR selon disponibilité."
+  "notes": "Movix prioritaire pour les films et séries, NoxPulse en secours. Direct avec 15 bouquets TvVoo, filtres par pays et bascule accélérée entre les sources."
 }
