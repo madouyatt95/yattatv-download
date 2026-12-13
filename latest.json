@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "versionCode": 121,
-  "versionName": "0.26.37",
-  "minVersionCode": 113,
+  "versionCode": 122,
+  "versionName": "0.26.38",
+  "minVersionCode": 122,
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.37/YattaTv.apk",
-    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/874216044",
-    "size": 15632183,
-    "sha256": "9ef166d228cdc0d5bbd222265c2f2673c225e9edcc919010d676b96ab8a21850"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.38/YattaTv.apk",
+    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/874487858",
+    "size": 15633983,
+    "sha256": "86d6babdfab56c4a473a12d3fc264c4324d7d9ac98fcb2b3ba8f9ee2ba3d9124"
   },
-  "notes": "Movix prioritaire pour les films et séries, NoxPulse en secours. Direct avec 15 bouquets TvVoo, filtres par pays et bascule accélérée entre les sources."
+  "notes": "Mise à jour requise. Films et Séries avec Gostrm en priorité, puis Movix, French Stream et NoxPulse selon le titre."
 }
