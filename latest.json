@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "versionCode": 122,
-  "versionName": "0.26.38",
-  "minVersionCode": 122,
+  "versionCode": 123,
+  "versionName": "0.26.39",
+  "minVersionCode": 123,
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.38/YattaTv.apk",
-    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/874487858",
-    "size": 15633983,
-    "sha256": "86d6babdfab56c4a473a12d3fc264c4324d7d9ac98fcb2b3ba8f9ee2ba3d9124"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.39/YattaTv.apk",
+    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/874732163",
+    "size": 15634215,
+    "sha256": "e23a5aad8b27079ae7930f767267735c60dfe4b67057541f17d31dca94a46ddc"
   },
-  "notes": "Mise à jour requise. Films et Séries avec Gostrm en priorité, puis Movix, French Stream et NoxPulse selon le titre."
+  "notes": "Mise à jour requise. Rétablissement du catalogue, des nouveautés et de la lecture des épisodes Anime-Sama."
 }
