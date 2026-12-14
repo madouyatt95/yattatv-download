@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "versionCode": 21,
-  "versionName": "0.1.20",
+  "versionCode": 22,
+  "versionName": "0.1.21",
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/mobile-v0.1.20/YattaTv-Mobile.apk",
-    "size": 18788130,
-    "sha256": "bd82b335e4feca8f5409969ab84b9efaaa58079cf58afdfe78f58bc8b2609899"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/mobile-v0.1.21/YattaTv-Mobile.apk",
+    "size": 18804514,
+    "sha256": "9b2174741a8c61721928311c73746d01dbd81d6bdd5cdbd0e2b04d809875463d"
   },
   "requiredVersionCode": 20,
-  "notes": "Direct · Catégories corrigées à distance et reprise automatique de la dernière source qui a fonctionné."
+  "notes": "Direct enrichi, priorité aux flux HLS et lecteur 6 en secours. NoxPulse en premier pour les films et séries."
 }

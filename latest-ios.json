@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "versionCode": 141,
-  "versionName": "0.9.102",
+  "versionCode": 143,
+  "versionName": "0.9.104",
   "ipa": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/ios-v0.9.102/YattaTv.ipa",
-    "size": 24446919,
-    "sha256": "1cecb9833a3aed664a35d412badc57860364c823c80c0939eaf6f2203f521102"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/ios-v0.9.104/YattaTv.ipa",
+    "size": 24527521,
+    "sha256": "f0ef017d32be6f292cdcd4aaa50220799ad8425633ca53ffb731ecc425937a61"
   },
   "minVersionCode": 140
 }
