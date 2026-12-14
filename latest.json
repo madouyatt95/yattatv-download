@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "versionCode": 123,
-  "versionName": "0.26.39",
+  "versionCode": 124,
+  "versionName": "0.26.40",
   "minVersionCode": 123,
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.39/YattaTv.apk",
-    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/874732163",
-    "size": 15634215,
-    "sha256": "e23a5aad8b27079ae7930f767267735c60dfe4b67057541f17d31dca94a46ddc"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.40/YattaTv.apk",
+    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/877261690",
+    "size": 15642870,
+    "sha256": "19f9338ae3ea02a543264ab0247b8bc98ae901a829c8baceb53b5d84497b22d1"
   },
-  "notes": "Mise à jour requise. Rétablissement du catalogue, des nouveautés et de la lecture des épisodes Anime-Sama."
+  "notes": "Direct · Catégories corrigées à distance et reprise automatique de la dernière source qui a fonctionné."
 }
