@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "versionCode": 125,
-  "versionName": "0.26.41",
+  "versionCode": 127,
+  "versionName": "0.26.43",
   "minVersionCode": 123,
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.41/YattaTv.apk",
-    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/879968525",
-    "size": 15661018,
-    "sha256": "c8d24e993ca0c4e95d9f8c32cf4801a3469281a30e195e8bef7acfcef767874a"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.43/YattaTv.apk",
+    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/887632379",
+    "size": 44934601,
+    "sha256": "54d0800f9ce958c708ee3e63490c3086844ae8dc5eba22babd7163b85579de37"
   },
-  "notes": "Direct enrichi, priorité aux flux HLS et lecteur 6 en secours. NoxPulse en premier pour les films et séries."
+  "notes": "Traduction des sous-titres anglais en français sur l’appareil, nouveaux catalogues, sélection des lecteurs et arrêt pendant le chargement."
 }
