@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "versionCode": 127,
-  "versionName": "0.26.43",
-  "minVersionCode": 123,
+  "versionCode": 130,
+  "versionName": "0.26.46",
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.43/YattaTv.apk",
-    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/887632379",
-    "size": 44934601,
-    "sha256": "54d0800f9ce958c708ee3e63490c3086844ae8dc5eba22babd7163b85579de37"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.46/YattaTv.apk",
+    "size": 45004955,
+    "sha256": "ec7e64cd2e1ff6113ede5c00806890d4de54b73e0d5ba1b09e176a575b0edcae",
+    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/909124362"
   },
-  "notes": "Traduction des sous-titres anglais en français sur l’appareil, nouveaux catalogues, sélection des lecteurs et arrêt pendant le chargement."
+  "minVersionCode": 123,
+  "notes": "StreamVista en secours dans le Direct et dans Matchs. Adresse MadPlay77 actualisée. Les lecteurs identifiés comme commentaires seuls sont masqués dans Matchs."
 }

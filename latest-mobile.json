@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "versionCode": 23,
-  "versionName": "0.1.22",
+  "versionCode": 24,
+  "versionName": "0.1.23",
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/mobile-v0.1.22/YattaTv-Mobile.apk",
-    "size": 46326363,
-    "sha256": "d59ff9b04a20596f304fa2457114f3945d2f5b55a697a2872b4a48bad31aae4f"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/mobile-v0.1.23/YattaTv-Mobile.apk",
+    "size": 46342821,
+    "sha256": "114db55c005663b2960ca35ce75c81c7cd634a4a6967e6ade0642785ffec354a"
   },
   "requiredVersionCode": 20,
-  "notes": "Traduction des sous-titres anglais en français sur l’appareil, nouveaux catalogues, sélection des lecteurs et arrêt pendant le chargement."
+  "notes": "StreamVista en secours dans le Direct et dans Matchs. Adresse MadPlay77 actualisée. Les lecteurs identifiés comme commentaires seuls sont masqués dans Matchs."
 }
