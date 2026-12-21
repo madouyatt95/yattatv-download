@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "versionCode": 130,
-  "versionName": "0.26.46",
+  "versionCode": 131,
+  "versionName": "0.26.47",
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.46/YattaTv.apk",
-    "size": 45004955,
-    "sha256": "ec7e64cd2e1ff6113ede5c00806890d4de54b73e0d5ba1b09e176a575b0edcae",
-    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/909124362"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.47/YattaTv.apk",
+    "size": 45005211,
+    "sha256": "20cdced9774cbfd921ae50ab6f776e33c227771bb1d63746b80ed75206e56ab1",
+    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/913364859"
   },
   "minVersionCode": 123,
-  "notes": "StreamVista en secours dans le Direct et dans Matchs. Adresse MadPlay77 actualisée. Les lecteurs identifiés comme commentaires seuls sont masqués dans Matchs."
+  "notes": "Direct • Lecteur 6 rétabli. En cas d’échec de chargement, YattaTv essaie les sources de secours disponibles. Les flux directs restent prioritaires."
 }
