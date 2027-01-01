@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "versionCode": 25,
-  "versionName": "0.1.24",
+  "versionCode": 26,
+  "versionName": "0.1.25",
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/mobile-v0.1.24/YattaTv-Mobile.apk",
-    "size": 46342821,
-    "sha256": "b110d00b5c3ed826e4affeb03a50b8dade55c74366e2fa672dacbec55560d4d4"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/mobile-v0.1.25/YattaTv-Mobile.apk",
+    "size": 46387877,
+    "sha256": "7369131f040350a7e34167e1ec492906296f7654d268903ab1b9ee540410bbd7"
   },
-  "requiredVersionCode": 20,
-  "notes": "Direct • Lecteur 6 rétabli. En cas d’échec de chargement, YattaTv essaie les sources de secours disponibles. Les flux directs restent prioritaires."
+  "requiredVersionCode": 26,
+  "notes": "Films, séries et animés · Filtrage renforcé des publicités et des QR codes qui recouvrent la vidéo, y compris après une pause. Les sous-titres restent visibles."
 }
