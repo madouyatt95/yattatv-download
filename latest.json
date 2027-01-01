@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "versionCode": 131,
-  "versionName": "0.26.47",
+  "versionCode": 132,
+  "versionName": "0.26.48",
   "apk": {
-    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.47/YattaTv.apk",
-    "size": 45005211,
-    "sha256": "20cdced9774cbfd921ae50ab6f776e33c227771bb1d63746b80ed75206e56ab1",
-    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/913364859"
+    "url": "https://github.com/madouyatt95/yattatv-download/releases/download/v0.26.48/YattaTv.apk",
+    "size": 45052467,
+    "sha256": "4e2d173722b869686ef2bddbaffd8f9ca1d18038b3e6d5fa763547c59eaa4773",
+    "apiUrl": "https://api.github.com/repos/madouyatt95/yattatv-download/releases/assets/985346471"
   },
-  "minVersionCode": 123,
-  "notes": "Direct • Lecteur 6 rétabli. En cas d’échec de chargement, YattaTv essaie les sources de secours disponibles. Les flux directs restent prioritaires."
+  "minVersionCode": 132,
+  "notes": "Films et séries · Le lecteur masque les fenêtres publicitaires et les QR codes superposés à la vidéo, y compris après une pause. Les sous-titres et les commandes de la télécommande restent accessibles."
 }
